@@ -8,10 +8,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.example.tugasproyek244" />
+                  <option name="mobileSdkAppId" value="1:725086748590:android:159d1257dcf39a133d123f" />
+                  <option name="projectId" value="tugasproyek-ef380" />
+                  <option name="projectNumber" value="725086748590" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />

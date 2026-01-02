@@ -6,25 +6,40 @@
     android:layout_height="match_parent"
     tools:context=".AmbilGambarActivity">
 
+    <ImageView
+        android:id="@+id/iv_hasil_foto"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="32dp"
+        android:background="#EEEEEE"
+        android:contentDescription="Hasil Foto"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toTopOf="@+id/btn_ambil_gambar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@tools:sample/avatars" />
+
     <ImageButton
         android:id="@+id/btn_ambil_gambar"
-        android:layout_width="150dp"
-        android:layout_height="150dp"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginBottom="50dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:scaleType="fitCenter"
         android:src="@android:drawable/ic_menu_camera"
-        app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Ambil Gambar"
-        android:textSize="18sp"
+        android:layout_marginTop="8dp"
+        android:text="Klik Kamera"
         android:textStyle="bold"
-        android:layout_marginTop="16dp"
-        app:layout_constraintTop_toBottomOf="@+id/btn_ambil_gambar"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"/>
+        app:layout_constraintEnd_toEndOf="@+id/btn_ambil_gambar"
+        app:layout_constraintStart_toStartOf="@+id/btn_ambil_gambar"
+        app:layout_constraintTop_toBottomOf="@+id/btn_ambil_gambar" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

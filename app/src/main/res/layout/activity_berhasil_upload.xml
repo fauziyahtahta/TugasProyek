@@ -10,7 +10,7 @@
         android:id="@+id/iv_success"
         android:layout_width="150dp"
         android:layout_height="150dp"
-        android:src="@android:drawable/checkbox_on_background"
+        android:src="@drawable/checkbox_on_background"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
