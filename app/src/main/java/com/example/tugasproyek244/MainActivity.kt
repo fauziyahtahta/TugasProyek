@@ -32,9 +32,8 @@ class MainActivity : AppCompatActivity() {
                     true
                 }
 
-                // --- BARANG (FIXED!!) ---
+                // --- BARANG ---
                 R.id.navigation_barang -> {
-                    // SEKARANG KITA PANGGIL FRAGMENT LIST BARANGNYA
                     loadFragment(BarangFragment())
                     true
                 }
@@ -42,13 +41,17 @@ class MainActivity : AppCompatActivity() {
                 // --- PESAN ---
                 R.id.navigation_pesan -> {
                     Toast.makeText(this, "Fitur Pesan menyusul ya! 🚀", Toast.LENGTH_SHORT).show()
+                    // Jika ingin tetap di halaman sebelumnya, biarkan false.
+                    // Jika ingin buat fragment pesan nanti, ubah ke loadFragment dan return true.
                     false
                 }
 
-                // --- AKUN ---
+                // --- AKUN (PERBAIKAN DI SINI) ---
                 R.id.navigation_profile -> {
-                    Toast.makeText(this, "Fitur Akun menyusul ya! 👤", Toast.LENGTH_SHORT).show()
-                    false
+                    // Panggil ProfileFragment agar tampilan profil muncul
+                    loadFragment(ProfileFragment())
+                    // Return true agar item menu terlihat terpilih/aktif
+                    true
                 }
 
                 else -> false
